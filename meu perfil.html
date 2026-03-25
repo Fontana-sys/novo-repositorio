@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="pt-br"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meu perfil</title>
+</head>
+<body>
+    <header>
+        <h1>Victor Daniel Fontana Silva</h1>
+    </header>
+    <main>
+
+    <section>
+        <p>olá, meu nome é Victor, tenho 18 anos, sou estudante do curso de Ciências da computação na UniJorge</p>
+    </section>
+
+    <section><h2>hobbies</h2></section>
+    <ul>
+        <li>jogar</li>
+        <li>assistir filmes</li>
+        <li>estudar</li>
+        <li> praticar esportes</li>
+    </ul>
+    <section><h2>Gostos e desgostos</h2></section>
+    <p>gosto de: viajar,praticar exercicios fisicos principalmente esportes como vôlei e handbol
+desgosto de: mentiras, injustas e preconceitos</p>
+<section>
+    <h2>espectativas para o curso:</h2>
+    <p>minha expectativa para o curso é aprender muito sobre a área de computação, desenvolver minhas habilidades técnicas e teóricas, e me preparar para o merdado de trabalho assim me tornando um exelente profissional.</p>
+
+</section>
+
+</main>
+<footer><a href="edit: link da sua conta no github" target="_blank">
+
+<img src="./meu perfil_files/Fontana-sys.png" alt="GitHub" width="30" height="30">
+
+<span> Fontana-sys </span>
+
+</a>
+</footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
